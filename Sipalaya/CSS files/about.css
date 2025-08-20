@@ -1,0 +1,47 @@
+.story {
+    text-align: center;
+    line-height: 25px;
+    margin-top: 60px;
+    color: #0000ff;
+    font-weight: 200px;
+}
+
+.bgc {
+    background-color: #020126;
+    margin-top: 50px;
+}
+
+.bgc h1 {
+    color: #b00db9
+}
+
+.bgc p {
+    color: #fff;
+}
+
+.bgc h3 {
+    color: #b00db9
+}
+
+.proud h1 {
+    text-align: center;
+}
+
+.students {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    line-height: 25px;
+}
+
+.teams {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+}
+
+.teams p {
+    line-height: 25px;
+}
+
+.teams b {
+    color: #ff0000;
+}

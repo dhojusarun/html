@@ -1,0 +1,85 @@
+/* .position { */
+    /* border: 2px solid #ff0f; */
+    /* width: 400px; */
+    /* height: 300px; */
+    /* box-shadow: 2px 1px 10px 10px #ff0000; */
+    /* background-color: #22f; */
+    /* color:#fff; */
+    /* padding:3px;
+    position: static; */
+    /* position: relative; */
+    /* position: absolute; */
+    /* top: 100px; */
+    /* left: 105px; */
+/* } */
+
+/* .position2 { */
+    /* border: 2px solid #ff0f; */
+    /* width: 400px; */
+    /* height: 300px; */
+    /* box-shadow: 2px 1px 10px 10px #808080; */
+    /* padding: 3px; */
+    /* position: static; */
+    /* position: fixed; */
+    /* background-color: #36f023; */
+
+     /* position: relative; */
+    /* /* top: 100px; */
+    /* left: 500px; */
+/* } */
+
+/* .parent { */
+    /* border: 2px solid #808080; */
+    /* width: 600px; */
+    /* height: 1600px; */
+    /* margin: auto; */
+    /* padding: 4px; */
+    /* position: relative; */
+    /* position:sticky;
+    top:10px; */
+/* } */
+
+/* position properties (behavior):
+ 1. relative - afno thau bata jati left right garyo teti nai janxa tara afno space lirako hunxa
+2. static - default
+3.sticky - jati samma ko distance (pixel) diyo tetti samma move vairakhxa ani tespaxi fixed hunxa
+4. absolute - afno thau xodera tala mathi garxa / afno parent position xa ki nai check garxa ani if xna vane ancestor lai gayera check garxa ani matra move garne garxa
+kunai div bhitra xa ki nai vanera herxa (div bhitra div) tesma xna vane body ma check garxa tara if body ma nh xna vane paxi html ma check garxa. parent lai check garera ka bata move garne vanera herxa
+5. fixed - jun thau ma xa tetai basirakhne movement na hune
+ */
+/* position properties (movement)
+ left
+ right
+ top 
+ bottom */
+
+
+
+
+ .parent{
+    border:2px solid #ff0000;
+    height:200px;
+    padding:100px
+ }
+
+ .box{
+    border:2px solid #0d36db;
+    width:100px;
+    height:100px;
+    position:absolute;
+ }
+ .position1{
+    background-color: #ff0000;
+    z-index: 4;
+ }
+ .position2{
+    background-color: #1e00ff;
+    left:60px;
+    z-index:2;
+ }
+ .position3{
+    background-color: #29f516;
+    z-index:3;
+    top:80px;
+ }
+ 

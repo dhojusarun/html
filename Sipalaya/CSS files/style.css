@@ -1,0 +1,219 @@
+*{
+    padding:0px;
+    margin:0px;
+    font-family: 'Times New Roman', Times, serif;
+    box-sizing: border-box;
+}
+/* header */
+.header{
+    display:flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 15px 30px;
+    background-color:#FF00FF;
+    border-bottom: 1px solid #ddd;
+}
+.header img{
+    max-width: 200px;
+    height: auto;
+}
+.header nav ul{
+    list-style: none;
+    display:flex;
+    gap: 20px;
+}
+.header nav ul li a {
+    text-decoration: none;
+    font-size: 16px;
+    color: #333;
+}
+/* main section */
+.main{
+        display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 50px 20px;
+    background-color: #f5f7fa;
+}
+.main img {
+    max-width: 100%;
+    height: auto;
+    margin-bottom: 20px;
+}
+.main h1{
+    color: #222;
+    margin-bottom: 15px;
+    line-height: 1.3;
+}
+.main p {
+    color: #555;
+    max-width: 600px;
+    margin-bottom: 25px;
+}
+.main a button {
+    background-color: #0077cc;
+    color: white;
+    font-size: 1rem;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.container {
+  display: grid;
+  grid-template-columns: repeat(3,1fr);
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card h3 {
+  color: #2c3e50;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 0.95rem;
+}
+.sipalaya{
+    text-align: center;
+    margin-top: 20px;
+}
+.course {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.course img {
+  max-width: 400px;
+}
+
+.information {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px 60px;
+}
+
+.information div {
+  display: flex;
+  flex-direction: column;
+}
+
+.information h1 {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #4a2cc0;
+  margin: 0;
+}
+
+.information p {
+  font-size: 1rem;
+  color: #222;
+  margin-top: 4px;
+}
+.implement {
+    text-align: center;
+    padding: 60px 20px;
+    background: linear-gradient(135deg, #1a73e8, #4285f4, #6aa7ff);
+    color: #fff;
+    border-radius: 12px;
+    margin: 40px auto;
+    max-width: 900px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.implement h1 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.implement h2 {
+    font-size: 1.3rem;
+    margin-top: 25px;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+.implement button {
+    background: #ff9800;
+    color: #fff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.1rem;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 15px;
+}
+
+.implement button:hover {
+    background: #e68900;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.2);
+}
+
+.onlineInternship {
+    margin: 30px auto;
+    padding: 20px;
+    text-align: center;
+    background: #fff4e5;
+    color: #e65100;
+    border: 2px dashed #ff9800;
+    border-radius: 10px;
+    font-weight: bold;
+    max-width: 1000px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.08);
+}
+
+.onlineInternship h1 {
+    line-height: 1.5;
+}
+
+.sipalaya1{
+  display:grid;
+  grid-template-columns: repeat(3,1fr);
+  gap:10px;
+}
+.classes{
+  border:1px solid #000;
+}
+.classes img{
+  width:200px;
+}
+/* footer section */
+footer{
+    text-align: center;
+    background-color: blue;
+    color:#000;
+    margin-top:10px;
+}
+.contain{
+    display: flex;
+    background-color: beige;
+}
+.f{
+  text-align: left;
+}
+.f4{
+    text-align: right;
+    background-color: #FF00FF;
+}
+.copyright{
+  color:#fff;
+}

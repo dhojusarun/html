@@ -1,0 +1,50 @@
+*{
+    padding:0;
+    margin:0;
+    /* background-color: red; */
+}
+.box{
+    border:5px solid grey;
+    height:300px;
+    width:300px;
+    /* padding-left:50px;
+    padding-top: 50px; */
+    padding:50px;
+    /* margin:50px; */
+     /* margin-top: 100px;
+    margin-left: 100px; */
+    /* margin:100px */
+    margin: 100px;
+    /* margin-top: 100px; */
+    /* margin-bottom:50px; */
+    box-sizing: border-box;
+}
+/* .box1{
+    border:5px solid grey;
+    height:300px;
+    width:300px; */
+    /* padding-left:50px;
+    padding-top: 50px; */
+    /* padding:50px; */
+    /* margin-top: 100px;
+    margin-left: 100px; */
+    /* margin:100px */
+    /* margin: 100px; */
+    /* margin-top: 100px; 
+    }
+*/
+
+/*box model: 
+website box box ma xutera baneko hunxa teslai decorate garna lai box model concept use hunxa
+
+box model - 4 parts
+1. padding - border ra content bicha ko gap
+2. margin - euta box rw arko box ko bicha ko gap
+3.content - by default
+4. border 
+ */
+ /* duita box deko xa rw jasma badi margin hunxa tei applied hunxa duitai deko xa vane apply hundaina-margin collapse */
+ /* box sizing-eutai size ma box ko size rakhne tara tesko padding chahi badhaune
+ box-content - default mai rakhne kei changes na garne*/
+
+ /* box-sizing - height width change hudaina */

@@ -1,0 +1,153 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.page-title {
+    text-align: center;
+    margin: 40px 0 20px;
+    color: #1a73e8;
+}
+
+.info-list {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    list-style: none;
+    margin-bottom: 30px;
+}
+
+.info-list li {
+    color: #444;
+}
+
+.info-list li a {
+    text-decoration: none;
+    color: #1a73e8;
+    font-weight: 500;
+}
+
+.info-list li a:hover {
+    color: #0c47a1;
+}
+
+main iframe {
+    display: block;
+    margin: 20px auto;
+    border-radius: 12px;
+    border: none;
+    width: 90%;
+    max-width: 900px;
+    height: 400px;
+    box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+}
+
+.message-section {
+    text-align: center;
+    margin: 50px 20px 20px;
+}
+
+.message-title {
+    font-size: 2rem;
+    color: #222;
+    margin-bottom: 10px;
+}
+
+.message-desc {
+    color: #666;
+    line-height: 1.6;
+}
+
+.information {
+    text-align: center;
+    margin: 25px 0 50px;
+    color: #444;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.form-section {
+    max-width: 600px;
+    margin: auto;
+    background: #f9f9f9;
+    padding: 25px 30px;
+    border-radius: 12px;
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.form-section p {
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.form-section label {
+    display: block;
+    margin: 15px 0 5px;
+    color: #222;
+}
+
+.form-section input,
+.form-section textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.form-section input:focus,
+.form-section textarea:focus {
+    border-color: #1a73e8;
+    box-shadow: 0 0 6px rgba(26, 115, 232, 0.4);
+}
+
+.form-section textarea {
+    min-height: 120px;
+}
+
+.form-section button {
+    background: #1a73e8;
+    color: #fff;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-block;
+}
+
+.form-section button:hover {
+    background: #0c47a1;
+}
+
+.contact-info {
+    gap: 25px;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+.contact-block {
+    background: #f1f7ff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+}
+
+.contact-block:hover {
+    background: #e9f2ff;
+}
+
+.contact-block h2 {
+    color: #1a73e8;
+    margin-bottom: 10px;
+}
+
+.contact-block p {
+    color: #444;
+    line-height: 1.6;
+}

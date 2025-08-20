@@ -1,0 +1,9 @@
+.images{
+    display:grid;
+    grid-template-columns: repeat(3,1fr);
+    margin-top: 30px;
+}
+.images img{
+    width:500px;
+    height:600px;
+}

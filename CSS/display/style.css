@@ -1,0 +1,13 @@
+.box{
+    border:3px solid #ff000f;
+    height:200px;
+    width:200px;
+    display:inline-block;
+}
+span{
+       border:3px solid #ff000f;
+    height:200px;
+    width:200px;
+    display:inline-block; 
+}
+

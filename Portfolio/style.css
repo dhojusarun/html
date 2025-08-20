@@ -1,0 +1,160 @@
+* {
+  margin: 0;
+  padding: 0;
+  font-family: "poppins", sans-serif;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: rgb(12, 1, 1);
+  color: rgb(250, 248, 248);
+}
+/* --------Header Section--------- */
+.container {
+  padding: 10px 10%;
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+nav img{
+  height: 120px;
+  width:120px;
+}
+nav ul li {
+  display: inline-block;
+  list-style: none;
+  margin: 10px 20px;
+}
+nav ul li a {
+  text-decoration: none;
+  color: rgb(13, 13, 13);
+  font-size: 18px;
+  position: relative;
+}
+/* introduction section */
+.introduction{
+    display: flex;
+    text-align: justify;
+    font-size: 50; 
+    background-color: rgb(0, 0, 0);
+    gap: 50px;
+    margin:auto;
+    margin-left: 10px;
+    margin-right: 10px;
+}
+.introduction a button{
+    background-color: rgb(230, 14, 14);
+    color:rgb(12, 12, 12);
+}
+.introduction img{
+    box-shadow: 0px 0px 100px rgb(244, 82, 12);
+    height: 270px;
+    width: 250px;
+    background-color: rgb(176, 146, 146)
+}
+/* About Section */
+.about{
+    display: flex;
+    text-align: justify;
+    gap:50px;
+    background-color: rgb(0, 0, 0);
+    margin:auto;
+    margin-left:10px;
+    margin-right:10px;
+}
+.about img{
+    width: 200px;
+    box-shadow: 0px 0px 100px rgb(244, 82, 12);
+
+}
+.skill {
+    display: grid;
+    background-color:  rgb(176, 146, 146);
+}
+/* skills section */
+.skill {
+  text-align: center;
+  padding: 40px 20px;
+  background: rgb(176, 146,146);
+  border-radius: 12px;
+  border:2px solid rgb(230, 14, 14);
+  box-shadow: 0px 0px 100px #ff0000;
+}
+
+.skill h1 {
+  margin-bottom: 20px;
+  color: rgb(255, 255, 255);
+}
+
+.skills {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  flex-wrap: wrap;
+  margin-bottom: 30px;
+}
+.button {
+  text-align: center;
+  padding: 40px 20px;
+  background: rgb(176, 146, 146);
+  border-radius: 12px;
+}
+
+.button h2 {
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.button h5 {
+  font-size: 20px;
+  font-weight: normal;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.button a button {
+  padding: 12px 24px;
+  font-size: 15px;
+  background: rgb(244, 82, 12);
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+/* footer section */
+.footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: rgb(17, 17, 17);
+  padding: 20px 40px;
+  border-top: 3px solid rgb(0, 119, 255);
+  flex-wrap: wrap;
+}
+
+.footer .logo img {
+  width: 100px;
+}
+
+.footer .social-icons {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+
+.footer p {
+  width: 100%;
+  text-align: center;
+  margin-top: 10px;
+  font-size: 0.9rem;
+  color: rgb(204, 204, 204);
+}
+
+
+
+

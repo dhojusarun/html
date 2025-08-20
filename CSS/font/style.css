@@ -1,0 +1,40 @@
+p {
+    border: 2px solid aquamarine;
+    height: 100px;
+    /* font-family:
+    serif, san-serif,monospace */
+    /* font-family:'Courier New', Courier, monospace */
+    /* font-family:  serif; */
+    /* font-family: 'Times New Roman', Times, serif; */
+    /* font-family: sans-serif; */
+    /* font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; */
+    font-family: "Edu NSW ACT Cursive", cursive;
+    /* font-size: small; */
+    /* font-size: larger; */
+    font-size: 20px;
+    font-weight: 400;
+    font-style: italic;
+    /* font-style: oblique; */
+    /* text-transform: capitalize-harek word ko first letter lai capitalize garne/lowercase-sabai lai lower case ma lane/uppercase-sabai letter lai capital garne; */
+    text-transform: capitalize;
+    /* text-transform: lowercase; */
+    /* text-transform: uppercase; */
+    /* text-decoration: underline/line-through/overline; */
+    text-decoration: underline 2px wavy red;
+    /* text-align: left/center/right; */
+    /* text-align: center; */
+    /* text-align: right; */
+    /* text-align: justify; */
+    text-shadow: 2px 7px 15px red;
+    line-height: 50px;
+    word-spacing: 25px;
+    /* letter-spacing: 20px; */
+}
+
+
+
+/* monospace: harek letter same type hunxa 
+san-serif: letter haru ma kunai tilt side hudaina
+serif: letter haru ma tilt hunxa ra halka design dine garinxa
+x offset,Y offset, blur, color
+*/

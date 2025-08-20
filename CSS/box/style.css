@@ -1,0 +1,23 @@
+.box{
+    border:2px solid #ff0000;
+    height:200px;
+    width:200px;
+    margin:auto;
+    margin-top: 100px;
+    padding:3px;
+    overflow:auto;
+    /* overflow-x: hidden;
+    overflow-y:auto; */
+    box-shadow:50px 6px 42px 45px #ff0000;
+
+}
+
+/* box vanda bahirw gako lai overflow vaninxa 
+overflow properties: 1.visible - default
+2. auto (most useful) - thorai text xa vane scroll bar dekhidaina if dherai xa vane matra scroll bar dekhinxa
+3.hidden- lukaidine
+4.scroll - text lai scroll garne
+overflow-x le dubai side ma handle garinxa
+overflow-y le y axis ma matra dekhinxa
+box-shadow properties: x y blur radius color
+*/
